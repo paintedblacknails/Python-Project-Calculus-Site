@@ -755,7 +755,7 @@ if __name__ == "__main__":
             "and arc lengths."
         ),
         sources="Drafter library and MathJax.",
-        planning=[],
+        planning=["Copy of CS1 Final Project 1_ Design.docx","Copy of CS1 Final Project 0_ Pick a Problem.docx"],
         links=[
             "https://github.com/paintedblacknails/"
             "Python-Project-Calculus-Site"
